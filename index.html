@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Emerald Tablets of Thoth | Ancient Wisdom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --emerald: #10b981;
+            --emerald-glow: rgba(16, 185, 129, 0.6);
+            --gold: #d4af37;
+            --gold-glow: rgba(212, 175, 55, 0.4);
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-ancient {
+            font-family: 'Cinzel', serif;
+        }
+
+        .glow-emerald { text-shadow: 0 0 20px var(--emerald-glow); }
+        .glow-gold { text-shadow: 0 0 15px var(--gold-glow); }
+
+        .emerald-border {
+            border: 1px solid var(--emerald);
+            box-shadow: 0 0 15px var(--emerald-glow);
+        }
+
+        .gold-btn {
+            background: linear-gradient(45deg, #996515, #d4af37, #f9e076, #d4af37, #996515);
+            background-size: 200% auto;
+            transition: 0.5s;
+            color: #000;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .gold-btn:hover {
+            background-position: right center;
+            box-shadow: 0 0 20px var(--gold-glow);
+            transform: scale(1.05);
+        }
+
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <header class="min-h-screen flex flex-col items-center justify-center text-center px-6 relative">
+        <div class="z-10">
+            <h1 class="text-4xl md:text-7xl font-bold mb-4 glow-emerald text-emerald-400 font-ancient tracking-tighter">
+                THE EMERALD TABLETS <br> <span class="text-gold-500 glow-gold">OF THOTH</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-400 tracking-[0.3em] uppercase mb-12">
+                Ancient Wisdom. Hidden Knowledge. Eternal Truth.
+            </p>
+            <a href="#payment" class="gold-btn px-12 py-5 rounded-sm text-lg shadow-2xl inline-block">
+                Unlock The Knowledge
+            </a>
+        </div>
+    </header>
+
+    <section id="payment" class="py-32 bg-neutral-950/30">
+        <div class="max-w-2xl mx-auto px-6">
+            <div class="emerald-border bg-black p-12 rounded-sm text-center">
+                <h3 class="text-3xl text-white mb-2 font-ancient">Begin Your Initiation</h3>
+                <div class="text-5xl font-bold text-white mb-10">5 <span class="text-2xl text-gray-500">USDT</span></div>
+                <a href="https://s.binance.com/fgBboAM7" target="_blank" class="gold-btn block w-full py-6 rounded-sm text-xl mb-8">
+                    Pay with Binance Pay
+                </a>
+                <p class="text-gray-500 text-sm">Requested by: <span class="text-white">Ridhak122</span></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center">
+        <a href="mailto:barkatimohamedridha1@gmail.com" class="text-white">
+            barkatimohamedridha1@gmail.com
+        </a>
+        <p style="margin-top:20px;font-size:12px;color:#555;">© 2025 THE EMERALD TABLETS REVEALED</p>
+    </footer>
+
+</body>
+</html>
